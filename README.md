@@ -23,9 +23,9 @@ EU Academic Exchange Alumnus — Mykolas Romeris University (Vilnius, Lithuania)
 
 ### 02 · Interactive 3D Studios & Bare-Metal Systems
 
-- [**Concert Quraq Dombyra 3D Studio**](https://a4ns.github.io/dombyra-3d/) ([Source](https://github.com/a4ns/dombyra-3d)) — Procedural Three.js r187 Kazakh concert dombyra studio with real-time Karplus-Strong WebAudio string synthesis, exploded anatomy, and glTF 2.0 export.
+- [**Concert Quraq Dombyra 3D Studio**](https://a4ns.github.io/dombyra-3d/) ([Source](https://github.com/a4ns/dombyra-3d)) — Procedural Three.js r187 Kazakh concert dombyra studio with real-time Karplus-Strong WebAudio string synthesis, exploded anatomy, and compact glTF 2.0 export (`7.28 MB`, `-62.8%`).
 - [**Cybertruck 3D Interactive Studio**](https://a4ns.github.io/cybertruck-3d/) ([Source](https://github.com/a4ns/cybertruck-3d)) — Offline Three.js r187 WebGL2 PBR showcase with articulated closures (vault tonneau, frunk, tailgate, doors) and 3 studio environments.
-- [**0blocks (`qblocks-zero`)**](https://github.com/a4ns/qblocks-zero) — Zero-dependency C23 + AArch64 ASM Vulkan 1.4 & raw Wayland DMA-BUF engine on Apple Silicon M2 Linux (`libc.so.6` only, `0` malloc, `2.57 MiB` binary).
-- [**open-h14-cc**](https://github.com/a4ns/open-h14-cc) — Clean-room zero-dependency Rust compiler, 3D SRAM tile scheduler, Z3 `QF_BV` formal verifier & `32 MiB` simulator for Apple M2 Neural Engine (`drm/ane_accel`).
-- [**amx-worldfork**](https://github.com/a4ns/amx-worldfork) — Bare-metal Apple Silicon `/dev/kvm` 4-way CoW micro-VM fork engine (`1.79 µs` rewind, zero userfaultfd) & hardware-watchpoint Time-Travel Debugger.
+- [**0blocks (`qblocks-zero`)**](https://github.com/a4ns/qblocks-zero) — Zero-dependency C23 + dual-arch ASM (`NEON` + `AVX2`) Vulkan 1.4 & raw Wayland DMA-BUF engine (`v2.0.0`, `libc.so.6` only, `0` malloc, `4.13 MiB` ARM64 / `4.57 MiB` x86_64, `9` worlds, `18` craft).
+- [**open-h14-cc**](https://github.com/a4ns/open-h14-cc) — Clean-room zero-dependency Rust compiler, 3D SRAM tile scheduler, Z3 `QF_BV` formal verifier (`14` proofs: `6` `unsat` + `8` `sat`), `111` tests & `32 MiB` simulator for Apple M2 Neural Engine (`drm/ane_accel`).
+- [**amx-worldfork**](https://github.com/a4ns/amx-worldfork) — Bare-metal Apple Silicon `/dev/kvm` 4-way CoW micro-VM fork engine (`1.75 µs` p50 rewind, zero userfaultfd, `148` tests) & hardware-watchpoint Time-Travel Debugger.
 - **Q. + Soz v3.1** *(Private)* — Pure-Rust Voice & Second-Brain AI OS (`548ms` warm voice dictation, `3.1 MiB` combined live daemon footprint on ARM64 Linux).
